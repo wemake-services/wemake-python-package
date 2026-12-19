@@ -30,7 +30,7 @@ python -m venv .venv
 pip install -U pip
 
 # Testing the project:
-POETRY_VIRTUALENVS_CREATE=false poetry install
+POETRY_VIRTUALENVS_CREATE=false poetry install --with docs
 make test
 
 # Extra tests for the infra:
@@ -45,3 +45,6 @@ git commit -m 'Initial'
 # Run `pre-commit` checks:
 pip install -U pre-commit
 pre-commit run -a
+
+# Testing documentation:
+sphinx-build -W -b html docs docs/_build/html
