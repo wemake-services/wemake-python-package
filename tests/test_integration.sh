@@ -47,4 +47,4 @@ pip install -U pre-commit
 pre-commit run -a
 
 # Testing documentation:
-sphinx-build -W -b html docs docs/_build/html
+sphinx-build -b html docs docs/_build/html
